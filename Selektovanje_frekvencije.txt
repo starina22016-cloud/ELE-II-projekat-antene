@@ -6,3 +6,5 @@ za to će mi biti potrebni poteciometri (Idealno digitalni) koji imaju promenlji
 	- za low pass filter:
 		- kondenzator od 10pF
 		- potenciometar 1,6kohm do 16ohm
+
+neću koristiti ove metode filtracije već ću koristiti 6th order butterworth bandpass filter
