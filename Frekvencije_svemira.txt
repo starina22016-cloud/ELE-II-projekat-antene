@@ -1,0 +1,4 @@
+pulsari = {400MHz-1GHz}
+
+Kozmičko mikrotalasno zračenje = {10GHz-20GHz}
+
