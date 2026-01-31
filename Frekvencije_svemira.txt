@@ -1,4 +1,4 @@
 pulsari = {400MHz-1GHz}
-
+21 cm hydrogen spectrum - {1420.4MHz}
 Kozmičko mikrotalasno zračenje = {10GHz-20GHz}
 
