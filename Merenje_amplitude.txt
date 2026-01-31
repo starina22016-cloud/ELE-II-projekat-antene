@@ -1,0 +1,6 @@
+postoji potencijalni problem greške u merenju zbog Forvard votage droppa diode
+	ideje za rešenje:
+		1. pojačam signal za količinu tog Forvard votage droppa
+		2. dodam u merenju količinu tog Forvard votage droppa digitalno
+			2.1. moguća greška zbog konvertovanja iz analognog u digitalni
+	rešešnje?
