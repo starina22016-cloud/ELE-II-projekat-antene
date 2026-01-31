@@ -1,0 +1,8 @@
+trenutno ne znam na kojim frekvencijama ćemo da merimo. tako da ću predpostaviti opseg od 1MHz do 1GHz
+za to će mi biti potrebni poteciometri (Idealno digitalni) koji imaju promenljive vrednosti od:
+	- za high pass filter:
+		- kondenzator 10pF
+		- potenciometar 16kohm do 16ohm
+	- za low pass filter:
+		- kondenzator od 10pF
+		- potenciometar 1,6kohm do 16ohm
