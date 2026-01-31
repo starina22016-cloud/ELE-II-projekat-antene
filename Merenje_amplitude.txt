@@ -3,4 +3,9 @@ postoji potencijalni problem greške u merenju zbog Forvard votage droppa diode
 		1. pojačam signal za količinu tog Forvard votage droppa
 		2. dodam u merenju količinu tog Forvard votage droppa digitalno
 			2.1. moguća greška zbog konvertovanja iz analognog u digitalni
-	rešešnje?
+	rešešnje: uračunaćemo ga kasnije kada plotujemo.
+
+novi problem zbog selektovanja dela spektra a ne tačne frekvencije može se desiti da dođe do AM
+	to znači da ću morati da nađem prosečnu vrednost Fc i Fm da bih računao vrednost za otpornik kako bi došlo do manjeg ripple-a
+takođe dolazi do generisanje kompleksnijeg talasa
+jedini način da ga se rešim je uz pomoć filtera.
