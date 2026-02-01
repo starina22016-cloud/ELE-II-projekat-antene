@@ -8,3 +8,4 @@ za to će mi biti potrebni poteciometri (Idealno digitalni) koji imaju promenlji
 		- potenciometar 1,6kohm do 16ohm
 
 neću koristiti ove metode filtracije već ću koristiti 6th order butterworth bandpass filter
+biće mi koristan ovaj bandpass ali ću koristiti heterodyne reciver sa mixerom
